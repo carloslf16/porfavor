@@ -1,0 +1,15 @@
+# robots.txt para revellesabogados.es
+# Optimizado según Google SEO Starter Guide
+
+User-agent: *
+Allow: /
+Allow: /assets/
+Allow: /styles.css
+Allow: /script.js
+
+# Archivos que no deben ser indexados
+Disallow: /create_favicons.py
+Disallow: /server.py
+
+# Sitemap
+Sitemap: https://revellesabogados.es/sitemap.xml
